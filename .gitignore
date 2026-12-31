@@ -13,3 +13,15 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Environment & Secrets
+.env
+.env.*
+*.env
+*.jks
+*.keystore
+*.pem
+*.key
+*.p12
+secrets.*
+credentials.*
